@@ -23,6 +23,8 @@ If you have any problems, suggestions or improvements, please submit the issue o
 
 ## Datasets
 
+- <a name="TCGA-virtual-ST"></a>**[TCGA virtual spatial transcriptomics atlas]** Multimodal virtual ST (H&E + expression + coords + genes) from DeepSpot-M on TCGA; 28,664 slides / 32 cancers / 295.3M spots / 10,865 patients (**medRxiv**) [[dataset](https://huggingface.co/datasets/ratschlab/TCGA_virtual_spatial_transcriptomics_atlas)] [[paper](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1)] [[code](https://github.com/ratschlab/DeepSpotM)]![GitHub stars](https://img.shields.io/github/stars/ratschlab/DeepSpotM.svg?logo=github&label=Stars)
 
+- <a name="HEST-Xenium-virtual-ST"></a>**[HEST Xenium virtual spatial transcriptomics]** Multimodal virtual single-cell ST (H&E + expression + coords + genes) from DeepSpot-M on 59 HEST-1k Xenium samples; ~13.3M cells / 22 tissue types (**medRxiv**) [[dataset](https://huggingface.co/datasets/ratschlab/HEST_Xenium_virtual_spatial_transcriptomics)] [[paper](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1)] [[code](https://github.com/ratschlab/DeepSpotM)]![GitHub stars](https://img.shields.io/github/stars/ratschlab/DeepSpotM.svg?logo=github&label=Stars)
 
 
